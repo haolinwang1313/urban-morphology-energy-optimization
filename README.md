@@ -156,4 +156,9 @@ If this repository is useful in your research, please cite the paper:
 
 ## License
 
-This project is licensed under the [MIT License](LICENSE).
+The code, surrogate models and optimization results are licensed under the [MIT License](LICENSE). The geospatial data keep the licenses of their sources:
+
+- Layers derived from OpenStreetMap, the 250 m grid layers and `surrogate/data/dataset_20x3.csv`: [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/), © OpenStreetMap contributors.
+- Land use, building footprints and bus network: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+[Data sources and licenses](RawData/DATA_SOURCES.md) lists the source and license of each file.

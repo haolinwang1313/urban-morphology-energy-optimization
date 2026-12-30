@@ -4,13 +4,22 @@
     path: RawData/gpkg
     role: geospatial input layers
     source: See RawData/DATA_SOURCES.md
-    license: TODO
+    license: ODbL-1.0 or CC-BY-4.0, depending on the file; see RawData/DATA_SOURCES.md
     redistributable: true
     size: 34115584 bytes
     sha256: data/rawdata-gpkg.sha256
     description: Released geospatial layers used by the district-scale morphology workflow.
     generation_script: TODO
     notes: The release keeps source notes in RawData/DATA_SOURCES.md.
+  - id: surrogate-feature-table
+    name: Surrogate feature table
+    path: surrogate/data/dataset_20x3.csv
+    role: surrogate inputs and energy targets on the 250 m grid
+    source: Computed from the layers in RawData/gpkg
+    license: ODbL-1.0
+    redistributable: true
+    description: Twenty features and three energy targets for each grid cell.
+    notes: Contains information from OpenStreetMap; see RawData/DATA_SOURCES.md.
   - id: surrogate-assets
     name: Surrogate model metrics, scalers, and model JSON files
     path: surrogate
