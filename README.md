@@ -1,23 +1,15 @@
 # A surrogate-assisted framework for district-scale urban morphology optimization toward reduced building energy demand
 
-[![DOI](https://img.shields.io/badge/DOI-10.1016%2Fj.apenergy.2026.128294-blue.svg)](https://doi.org/10.1016/j.apenergy.2026.128294)
-[![License](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Python](https://img.shields.io/badge/Python-3.9+-blue.svg)](https://www.python.org/)
 [![Journal](https://img.shields.io/badge/Journal-Applied%20Energy-2f855a.svg)](https://doi.org/10.1016/j.apenergy.2026.128294)
+[![DOI](https://img.shields.io/badge/DOI-10.1016%2Fj.apenergy.2026.128294-2b6cb0.svg)](https://doi.org/10.1016/j.apenergy.2026.128294)
+[![License](https://img.shields.io/badge/License-MIT-dd6b20.svg)](LICENSE)
+[![Python](https://img.shields.io/badge/Python-%3E%3D3.9-805ad5.svg)](https://www.python.org/)
 
-This repository accompanies the paper **"A surrogate-assisted framework for district-scale urban morphology optimization toward reduced building energy demand"** ([*Applied Energy*](https://www.sciencedirect.com/journal/applied-energy), 2026). It contains the public code, released geospatial layers, surrogate model assets, optimization outputs, and reproducibility notes for the district-scale urban morphology optimization workflow.
+This repository accompanies the paper **"A surrogate-assisted framework for district-scale urban morphology optimization toward reduced building energy demand"** (*Applied Energy*, 2026). It contains the public code, released geospatial layers, surrogate model assets, optimization outputs, and reproducibility notes for the district-scale urban morphology optimization workflow.
 
 ## Publication
 
-**A surrogate-assisted framework for district-scale urban morphology optimization toward reduced building energy demand**
-
-[*Applied Energy*](https://www.sciencedirect.com/journal/applied-energy)
-
-2026-11 | Journal article
-
-DOI: [10.1016/j.apenergy.2026.128294](https://doi.org/10.1016/j.apenergy.2026.128294)
-
-Authors: Haolin Wang; Zhi Wu; Wei Gu; Pengxiang Liu; Qirun Sun; Wei Wang
+H. Wang, Z. Wu, W. Gu, P. Liu, Q. Sun, and W. Wang, "A surrogate-assisted framework for district-scale urban morphology optimization toward reduced building energy demand," *Applied Energy*, vol. 422, Art. no. 128294, 2026. [https://doi.org/10.1016/j.apenergy.2026.128294](https://doi.org/10.1016/j.apenergy.2026.128294)
 
 ## Overview
 
@@ -90,8 +82,8 @@ This public release runs the surrogate-assisted optimization workflow with Pytho
 1. **Clone the repository**
 
 ```bash
-git clone https://github.com/haolinwang1313/Co-Opt-of-UM-and-ED-via-GA.git
-cd Co-Opt-of-UM-and-ED-via-GA
+git clone https://github.com/haolinwang1313/urban-morphology-energy-optimization.git
+cd urban-morphology-energy-optimization
 ```
 
 2. **Create a virtual environment and install Python dependencies**
@@ -147,19 +139,18 @@ See `data/README.md`, `data/catalog.yaml`, and `RawData/DATA_SOURCES.md` for the
 
 ## Citation
 
-If this repository or workflow is useful in your research, please cite:
+If this repository is useful in your research, please cite the paper:
 
 ```bibtex
-@article{wang2026surrogate,
-  title={A surrogate-assisted framework for district-scale urban morphology optimization toward reduced building energy demand},
-  author={Wang, Haolin and Wu, Zhi and Gu, Wei and Liu, Pengxiang and Sun, Qirun and Wang, Wei},
-  journal={Applied Energy},
-  volume={422},
-  pages={128294},
-  year={2026},
-  publisher={Elsevier},
-  doi={10.1016/j.apenergy.2026.128294},
-  url={https://doi.org/10.1016/j.apenergy.2026.128294}
+@article{wang2026morphology,
+  title   = {A surrogate-assisted framework for district-scale urban morphology optimization toward reduced building energy demand},
+  author  = {Wang, Haolin and Wu, Zhi and Gu, Wei and Liu, Pengxiang and Sun, Qirun and Wang, Wei},
+  journal = {Applied Energy},
+  volume  = {422},
+  pages   = {128294},
+  year    = {2026},
+  doi     = {10.1016/j.apenergy.2026.128294},
+  url     = {https://doi.org/10.1016/j.apenergy.2026.128294}
 }
 ```
 
